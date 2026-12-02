@@ -1,0 +1,147 @@
+{
+ "slug": "tema-prima-parqueadero",
+ "title_es": "Arriendo con parqueadero",
+ "title_en": "Parking space rental premium in Colombia",
+ "desc_es": "¿Cuánto más cuesta arrendar una vivienda con parqueadero? Se usan solo los avisos que dicen cuántos parqueaderos tienen: «con» es uno o más, «sin» es cero. Cobertura: país, ciudad, barrio. Fuente: Avisos recopilados por Aptología.",
+ "url": "https://www.aptologia.com/estudios/temas/prima-parqueadero",
+ "links": [
+  "https://www.aptologia.com/estudios/temas/prima-parqueadero",
+  "https://www.aptologia.com/datos",
+  "https://www.aptologia.com/datos/metodologia"
+ ],
+ "variables": [
+  "estudio",
+  "nivel",
+  "lugar",
+  "nombre",
+  "segmento",
+  "prima_comparable",
+  "cuota_con",
+  "mediana_con",
+  "mediana_sin",
+  "avisos",
+  "avisos_con",
+  "avisos_sin"
+ ],
+ "temporal": "2026-11-14",
+ "spatial": "Colombia",
+ "citation": "Aptología (2026). Arriendo con parqueadero [dataset]. Aptología, Bogotá, Colombia. https://www.aptologia.com/estudios/temas/prima-parqueadero. Licencia CC BY 4.0.",
+ "files": [
+  {
+   "name": "prima-parqueadero.csv",
+   "source": "https://www.aptologia.com/estudios/temas/csv/prima-parqueadero",
+   "rows": 258,
+   "header": "estudio,nivel,lugar,nombre,segmento,prima_comparable,cuota_con,mediana_con,mediana_sin,avisos,avisos_con,avisos_sin"
+  },
+  {
+   "name": "prima-parqueadero__armenia.csv",
+   "source": "https://www.aptologia.com/estudios/temas/csv/prima-parqueadero/armenia",
+   "rows": 1,
+   "header": "estudio,nivel,lugar,nombre,segmento,prima_comparable,cuota_con,mediana_con,mediana_sin,avisos,avisos_con,avisos_sin"
+  },
+  {
+   "name": "prima-parqueadero__barranquilla.csv",
+   "source": "https://www.aptologia.com/estudios/temas/csv/prima-parqueadero/barranquilla",
+   "rows": 18,
+   "header": "estudio,nivel,lugar,nombre,segmento,prima_comparable,cuota_con,mediana_con,mediana_sin,avisos,avisos_con,avisos_sin"
+  },
+  {
+   "name": "prima-parqueadero__bello.csv",
+   "source": "https://www.aptologia.com/estudios/temas/csv/prima-parqueadero/bello",
+   "rows": 12,
+   "header": "estudio,nivel,lugar,nombre,segmento,prima_comparable,cuota_con,mediana_con,mediana_sin,avisos,avisos_con,avisos_sin"
+  },
+  {
+   "name": "prima-parqueadero__bogota.csv",
+   "source": "https://www.aptologia.com/estudios/temas/csv/prima-parqueadero/bogota",
+   "rows": 39,
+   "header": "estudio,nivel,lugar,nombre,segmento,prima_comparable,cuota_con,mediana_con,mediana_sin,avisos,avisos_con,avisos_sin"
+  },
+  {
+   "name": "prima-parqueadero__bucaramanga.csv",
+   "source": "https://www.aptologia.com/estudios/temas/csv/prima-parqueadero/bucaramanga",
+   "rows": 1,
+   "header": "estudio,nivel,lugar,nombre,segmento,prima_comparable,cuota_con,mediana_con,mediana_sin,avisos,avisos_con,avisos_sin"
+  },
+  {
+   "name": "prima-parqueadero__cali.csv",
+   "source": "https://www.aptologia.com/estudios/temas/csv/prima-parqueadero/cali",
+   "rows": 11,
+   "header": "estudio,nivel,lugar,nombre,segmento,prima_comparable,cuota_con,mediana_con,mediana_sin,avisos,avisos_con,avisos_sin"
+  },
+  {
+   "name": "prima-parqueadero__cartagena.csv",
+   "source": "https://www.aptologia.com/estudios/temas/csv/prima-parqueadero/cartagena",
+   "rows": 13,
+   "header": "estudio,nivel,lugar,nombre,segmento,prima_comparable,cuota_con,mediana_con,mediana_sin,avisos,avisos_con,avisos_sin"
+  },
+  {
+   "name": "prima-parqueadero__chia.csv",
+   "source": "https://www.aptologia.com/estudios/temas/csv/prima-parqueadero/chia",
+   "rows": 4,
+   "header": "estudio,nivel,lugar,nombre,segmento,prima_comparable,cuota_con,mediana_con,mediana_sin,avisos,avisos_con,avisos_sin"
+  },
+  {
+   "name": "prima-parqueadero__cucuta.csv",
+   "source": "https://www.aptologia.com/estudios/temas/csv/prima-parqueadero/cucuta",
+   "rows": 3,
+   "header": "estudio,nivel,lugar,nombre,segmento,prima_comparable,cuota_con,mediana_con,mediana_sin,avisos,avisos_con,avisos_sin"
+  },
+  {
+   "name": "prima-parqueadero__envigado.csv",
+   "source": "https://www.aptologia.com/estudios/temas/csv/prima-parqueadero/envigado",
+   "rows": 20,
+   "header": "estudio,nivel,lugar,nombre,segmento,prima_comparable,cuota_con,mediana_con,mediana_sin,avisos,avisos_con,avisos_sin"
+  },
+  {
+   "name": "prima-parqueadero__itagui.csv",
+   "source": "https://www.aptologia.com/estudios/temas/csv/prima-parqueadero/itagui",
+   "rows": 9,
+   "header": "estudio,nivel,lugar,nombre,segmento,prima_comparable,cuota_con,mediana_con,mediana_sin,avisos,avisos_con,avisos_sin"
+  },
+  {
+   "name": "prima-parqueadero__la-estrella.csv",
+   "source": "https://www.aptologia.com/estudios/temas/csv/prima-parqueadero/la-estrella",
+   "rows": 2,
+   "header": "estudio,nivel,lugar,nombre,segmento,prima_comparable,cuota_con,mediana_con,mediana_sin,avisos,avisos_con,avisos_sin"
+  },
+  {
+   "name": "prima-parqueadero__manizales.csv",
+   "source": "https://www.aptologia.com/estudios/temas/csv/prima-parqueadero/manizales",
+   "rows": 1,
+   "header": "estudio,nivel,lugar,nombre,segmento,prima_comparable,cuota_con,mediana_con,mediana_sin,avisos,avisos_con,avisos_sin"
+  },
+  {
+   "name": "prima-parqueadero__medellin.csv",
+   "source": "https://www.aptologia.com/estudios/temas/csv/prima-parqueadero/medellin",
+   "rows": 68,
+   "header": "estudio,nivel,lugar,nombre,segmento,prima_comparable,cuota_con,mediana_con,mediana_sin,avisos,avisos_con,avisos_sin"
+  },
+  {
+   "name": "prima-parqueadero__pereira.csv",
+   "source": "https://www.aptologia.com/estudios/temas/csv/prima-parqueadero/pereira",
+   "rows": 2,
+   "header": "estudio,nivel,lugar,nombre,segmento,prima_comparable,cuota_con,mediana_con,mediana_sin,avisos,avisos_con,avisos_sin"
+  },
+  {
+   "name": "prima-parqueadero__rionegro.csv",
+   "source": "https://www.aptologia.com/estudios/temas/csv/prima-parqueadero/rionegro",
+   "rows": 17,
+   "header": "estudio,nivel,lugar,nombre,segmento,prima_comparable,cuota_con,mediana_con,mediana_sin,avisos,avisos_con,avisos_sin"
+  },
+  {
+   "name": "prima-parqueadero__sabaneta.csv",
+   "source": "https://www.aptologia.com/estudios/temas/csv/prima-parqueadero/sabaneta",
+   "rows": 21,
+   "header": "estudio,nivel,lugar,nombre,segmento,prima_comparable,cuota_con,mediana_con,mediana_sin,avisos,avisos_con,avisos_sin"
+  },
+  {
+   "name": "prima-parqueadero__santa-marta.csv",
+   "source": "https://www.aptologia.com/estudios/temas/csv/prima-parqueadero/santa-marta",
+   "rows": 5,
+   "header": "estudio,nivel,lugar,nombre,segmento,prima_comparable,cuota_con,mediana_con,mediana_sin,avisos,avisos_con,avisos_sin"
+  }
+ ],
+ "nfiles": 19,
+ "nrows": 505
+}
